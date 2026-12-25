@@ -22,7 +22,7 @@ format:
       <a class="bio-text-link" href="research.qmd">Explore my research <span aria-hidden="true">→</span></a>
     </div>
     <figure class="bio-figure">
-      <img src="images/syh.jpg" alt="Portrait of Sungyeon Hong">
+      <img src="images/moi_230328_portrait.jpg" alt="Portrait of Sungyeon Hong">
     </figure>
   </div>
 </section>
