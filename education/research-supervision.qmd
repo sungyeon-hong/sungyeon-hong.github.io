@@ -4,15 +4,8 @@ page-layout: full
 format:
   html:
     toc: false
-listing:
-  id: students-listing
-  contents:
-    - supervision/students.yml
-  template: supervision/student-row.ejs.md
-  sort: false
-  filter-ui: false
-  sort-ui: false
-  field-required: [title]
+
+
 ---
 
 
@@ -40,12 +33,7 @@ listing:
 
   </section>
 
-```
 
-::: {#students-listing}
-:::
-
-```{=html}
 
 	<div class="site-callout supervision-callout">
 
