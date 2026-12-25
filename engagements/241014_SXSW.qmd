@@ -12,3 +12,13 @@ image: ../../images/activity-placeholder.png
 
 
 With colleagues at the ANU School of Cybernetics, we set up <a href="https://cybernetics.anu.edu.au/news/2022/11/22/panic-a-serendipity-engine/"><i>PANIC!</i></a> (an interactive AI Art installation) at the SXSW Sydney 2024 Tech and Innovation Expo.
+
+
+## Resources
+
+- [My article](https://cybernetics.anu.edu.au/news/2025/11/27/playing-telephone-with-ai/) about a research work with PANIC. 
+- [School article](https://cybernetics.anu.edu.au/news/2024/10/20/SXSW-Sydney-2024/) about our PANIC demo at SXSW Sydney 2024.
+
+![In front of the PANIC booth at SXSW Sydney 2024 with my colleagues at the School of Cybernetics.](../images/groupe_241014_SXSW.jpg){.engagement-photo fig-align="center"}
+
+

@@ -1,0 +1,68 @@
+# Entries appear in this order within their group.
+# group: University teaching | Workshops & learning experiences | Curriculum development
+# Optional fields: period, status, code, context, context_url, url, institution_url, tags.
+- group: University teaching
+  title: Art and Interaction Computing
+  code: COMP1720/6720
+  role: Course convener
+  institution: ANU School of Computing
+  period: From Semester 2, 2027
+  start: "2027-07-01"
+  status: Upcoming
+  url: https://programsandcourses.anu.edu.au/course/COMP6720
+  description: >-
+    This course introduces creative coding and interaction design through the development of interactive artworks. Students explore graphics, sound, input devices, and programming as means of creative expression and experimentation.
+  tags:
+    - Undergraduate & postgraduate
+    - Creative computing
+    - Interaction design
+
+- group: University teaching
+  title: Building Cyber-Physical Systems I & II
+  code: CYBN8001
+  role: Course teaching
+  institution: ANU School of Cybernetics
+  period: From 2024 to present
+  start: "2024-02-20"
+  url: https://programsandcourses.anu.edu.au/course/cybn8001
+  context: Master of Applied Cybernetics · 24 units · Year-long course
+  context_url: https://cybernetics.anu.edu.au/education/masters/
+  description: >-
+    This core course in the Master of Applied Cybernetics enables students to critically analyse emerging technological constellations and engage in informed conversations about cybernetic systems. Grounded in a learning-by-making ethos, the course supports students as they design and build cyber-physical system prototypes both individually and in diverse collaborative teams.
+  tags:
+    - Postgraduate
+    - Cyber-physical systems
+    - Studio learning
+
+- group: Workshops & learning experiences
+  title: KNoTs (Know the Nature of Things)
+  role: SoCIETIE Affiliate · Workshop development and facilitation
+  institution: ANU McCusker Institute
+  period: From 2025 to present
+  start: "2025-09-29"
+  institution_url: https://mccuskerinstitute.anu.edu.au/
+  context: SoCIETIE Initiatives · Cybernetics for Social Impact
+  description: >-
+    As a SoCIETIE Affiliate, I develop and facilitate undergraduate workshops within the "Cybernetics for Social Impact" curriculum, which received the <i>Transdisciplinary Teaching Award 2025</i>. The workshops aim to equip students with transdisciplinary tools and systems perspectives for engaging with complex social issues, imagining hopeful futures, and creating meaningful impact.
+  tags:
+    - Undergraduate
+    - Transdisciplinarity
+    - Hopeful futures
+  # Original unpublished notes, retained for future revision:
+  # Through repeated delivery across successive cohorts, the workshop has become an evolving learning environment, continually refined through reflection, feedback, and experimentation.
+  # The workshop is designed to provide students with space and time to think through what it means by self-organisation, interact with other peers to embody the concept, and understand what makes systems resilient. We discuss the emergence of patterns in natural and sociotechnical contexts and identify cybernetic elements, such as agents, relationships, and feedback, to analyse self-organising systems with the aim of envisioning resilient and hopeful futures.
+
+- group: Workshops & learning experiences
+  title: Decoding/Leading AI through Cybernetics
+  role: Presenter team member
+  institution: ANU School of Cybernetics
+  period: From 2024 to present
+  start: "2024-11-28"
+  context: Navigating Cybernetic Futures Learning Experience · One-day module
+  context_url: https://cybernetics.anu.edu.au/education/learning-experiences/
+  description: >-
+    As part of the School's Learning Experience (LX) series, I contribute to the delivery of this one-day non-award module. Working within a presenter team, I help equip participants from industry, government, and community sectors with clearer ways of understanding AI as part of wider social, cultural, economic, and ecological systems.     The team has won <i>Transdisciplinary Teaching Award 2025</i>.
+  tags:
+    - Non-award
+    - AI literacy
+    - Professional education

@@ -13,10 +13,13 @@ image: ../../images/activity-placeholder.png
 ---
 
 
-At the first meeting of its kind, the conference brings together researchers exploring the intersection of geometric structure, statistical physics, and modern data-analytic techniques to better understand complex systems. I was invited to present my PhD work on geometry-driven hyperuniformity in two dimensions, alongside my more recent work on the semantic topologies of AI-mediated information flow.
+At the first meeting of its kind, the HTDA conference brings together researchers exploring the intersection of geometric structure, statistical physics, and modern data-analytic techniques to better understand complex systems. I was invited to present my PhD work on geometry-driven hyperuniformity in two dimensions, alongside my more recent work on the semantic topologies of AI-mediated information flow.
 
 
 ## Resources
 
 - <a href="https://www.uni-ulm.de/mawi/mawi-stochastik/allgemeines/aktuelles/hyperuniformity-and-topological-data-analysis-reisensburg-ulm-germany-6-10july2026/">Event website</a>
-- <a href="/research/hyperuniformity.html#publications">Related page and publications</a>
+- [Related page and publications](/research/hyperuniformity.html#publications) on my website for more details.
+
+
+![Compiled photos by conference organisers.](../images/groupe_260708_HTDA.webp){.engagement-photo fig-align="center"}

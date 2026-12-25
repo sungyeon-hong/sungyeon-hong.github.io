@@ -154,5 +154,26 @@
   },
   "engagements/map-data.ejs.md": {
     "map-data.ejs.html": "b95bbcec"
+  },
+  "teaching/engagement-row.ejs.md": {
+    "engagement-row.ejs.html": "2d1e6267"
+  },
+  "teaching/activity-row.ejs.md": {
+    "activity-row.ejs.html": "f79237c0"
+  },
+  "education/research-supervision.qmd": {
+    "research-supervision.html": "824108dc"
+  },
+  "education/teaching-engagements.qmd": {
+    "teaching-engagements.html": "f18a45fe"
+  },
+  "supervision/student-row.ejs.md": {
+    "student-row.ejs.html": "3684b288"
+  },
+  "education/teaching/activity-row.ejs.md": {
+    "activity-row.ejs.html": "d6f143fe"
+  },
+  "education/supervision/student-row.ejs.md": {
+    "student-row.ejs.html": "9714ecf8"
   }
 }

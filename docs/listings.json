@@ -1,5 +1,9 @@
 [
   {
+    "listing": "/education/teaching-engagements.html",
+    "items": []
+  },
+  {
     "listing": "/engagements.html",
     "items": [
       "/engagements/260721_GMHF.html",
@@ -10,5 +14,9 @@
       "/engagements/241014_SXSW.html",
       "/engagements/240609_SFI-CSSS.html"
     ]
+  },
+  {
+    "listing": "/education/research-supervision.html",
+    "items": []
   }
 ]

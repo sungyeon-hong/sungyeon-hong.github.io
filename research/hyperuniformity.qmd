@@ -14,7 +14,7 @@ format:
 ```{=html}
 <section class="research-subpage-intro">
   <a class="back-link" href="../research.html">← Research Overview</a>
-  <div class="research-kicker">Pattern formation · Emergent order ·  Hyperuniformity</div>
+  <div class="site-kicker">Pattern formation · Emergent order ·  Hyperuniformity</div>
   <h2 class="research-title">Order, disorder and in-between</h2>
 	<div class="research-lede">
 		<h3><i>How does order emerge from disorder? And what can we learn from the fascinating space in-between?</i></h3>
@@ -109,18 +109,45 @@ Today, these ideas continue to motivate my broader interest in [emergence](../re
         </p>
       </div>
     </article>
+    
+        <article class="publication-item">
+      <a class="publication-snapshot-link" href="https://doi.org/10.1088/1361-648X/ab3820">
+				<img class="publication-snapshot" src="../images/publications/iop_jpcm.png" alt="Snapshot image for JPhys Condensed Matter">
+			</a>
+      <div class="publication-detail">
+        <a class="title-link" href="https://doi.org/10.1088/1361-648X/ab3820" target="_blank" rel="noopener">
+        	<h3>Medium-range order in amorphous ices revealed by persistent homology<span class="external-arrow" aria-hidden="true">↗</span></h3>
+        </a>
+        <div class="publication-meta">
+          <strong>Authors:</strong> <u>Sungyeon Hong</u>, Donghun Kim<br>
+          <strong>Year:</strong> 2019<br>
+          <strong>Publisher:</strong> Journal of Physics: Condensed Matter
+        </div>
+        <p class="publication-description">
+          How does order manifest in seemingly disordered materials? Combining molecular dynamics (MD) simulations with persistent homology, this study uncovers hidden medium-range structural order in amorphous ices. It demonstrates how topological analysis can reveal distinct modes of molecular organisation in the absence of crystalline order, offering insights into the structural complexity of disordered materials.
+        </p>
+      </div>
+    </article>
   </div>
   </div>
 </section>
+
 
 
 <section class="research-subpage-section">
-  <h2 class="research-section-title">Interactive demo</h2>
-  <p>
-    Would you like to see how local interaction rules based on simple geometric relations between neighbouring points result in the emergence of spatial order? The interactive demo provides an intuition-building way to explore the local relaxation dynamics and emergent structures.
-  </p>
-  <a class="demo-button" href="../interactive/lloyd/">Launch interactive demo →</a>
+	<div class="site-callout">
+	  <div>
+	    <div class="site-kicker">Interactive demo</div>
+	    <h2>How does structural order emerge?</h2>
+	    <p>
+	      Would you like to see how local interaction rules based on simple geometric relations between neighbouring points result in the emergence of spatial order? The interactive demo provides an intuition-building way to explore the local relaxation dynamics and emergent structures.
+	    </p>
+	  </div>
+	  <a class="site-link" href="../interactive/lloyd/">Launch interactive demo →</a>
+	</div>
 </section>
+
+
 ```
 
 :::

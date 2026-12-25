@@ -12,7 +12,7 @@ format:
 
 	<section class="research-subpage-intro">
   	<a class="back-link" href="../research.html">← Research Overview</a>
-		<div class="research-kicker">Embodiment · Collective dynamics · Equilibrium</div>
+		<div class="site-kicker">Embodiment · Collective dynamics · Equilibrium</div>
 		<h2 class="research-title">Embodied complexity</h2>
 		<div class="research-lede">
 		  <h3><i>Can we experience complexity, rather than merely observe it?</i></h3>
@@ -62,11 +62,11 @@ format:
 					    An embodied experiment in self-organisation, where participants begin from arbitrary notes, anticipate the collective dynamic of the soundscape, and adapt through local listening until a shared collective musical state emerges.
 					  </p>
 
-					  <div class="project-card-tags" aria-label="Project themes">
-					    <span>Self-organisation</span>
-					    <span>Collective dynamics</span>
-					    <span>Cybernetics</span>
-					    <span>Music</span>
+					  <div class="site-tags project-card-tags" aria-label="Project themes">
+					    <span class="site-tag">Self-organisation</span>
+					    <span class="site-tag">Collective dynamics</span>
+					    <span class="site-tag">Cybernetics</span>
+					    <span class="site-tag">Music</span>
 					  </div>
 
 						<!--
@@ -116,15 +116,15 @@ format:
 
 
 	<section class="research-subpage-section">
-		<div class="research-collaboration-callout">
+		<div class="site-callout">
 		  <div>
-		    <div class="research-collaboration-kicker">Collaborate</div>
+		    <div class="site-kicker">Collaborate</div>
 		    <h2>Interested in making complexity tangible?</h2>
 		    <p>
 		      I welcome conversations with researchers, musicians, educators, designers, artists, roboticists, and creative technologists interested in developing participatory models, interactive installations, or learning experiences around emergence and collective behaviour.
 		    </p>
 		  </div>
-		  <a class="research-collaboration-link" href="../contact.html">Start a conversation <span aria-hidden="true">→</span></a>
+		  <a class="site-link" href="../contact.html">Start a conversation →</a>
 		</div>
 	</section>
 

@@ -1,0 +1,38 @@
+---
+title: ""
+page-layout: full
+format:
+  html:
+    toc: false
+listing:
+  id: teaching-engagement-listing
+  contents:
+    - teaching/teaching-activities.yml
+  template: teaching/activity-row.ejs.md
+  sort: false
+  filter-ui: false
+  sort-ui: false
+  field-required: [title, role, institution, description]
+---
+
+```{=html}
+<div class="site-page education-page education-subpage">
+  <section class="site-intro">
+    <a class="education-back-link" href="../education.html">← Education overview</a>
+    <h2>Teaching engagements</h2>
+    <p class="site-lede site-muted">
+		    My teaching engagement spans undergraduate, postgraduate, and non-award courses at ANU. Below highlights courses and other teaching opportunities, where I contribute to conceptual framing, facilitation, hands-on inquiry, and reflective learning design.
+		  </p>
+  </section>
+
+```
+
+::: {#teaching-engagement-listing}
+:::
+
+```{=html}
+
+
+
+</div>
+```

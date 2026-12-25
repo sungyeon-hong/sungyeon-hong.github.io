@@ -1,0 +1,100 @@
+---
+title: ""
+page-layout: full
+format:
+  html:
+    toc: false
+listing:
+  id: students-listing
+  contents:
+    - supervision/students.yml
+  template: supervision/student-row.ejs.md
+  sort: false
+  filter-ui: false
+  sort-ui: false
+  field-required: [title]
+---
+
+
+```{=html}
+<div class="site-page education-page education-subpage">
+  <section class="site-intro">
+    <a class="education-back-link" href="../education.html">← Education overview</a>
+    <h2>Research supervision</h2>
+    <p class="site-lede site-muted">
+		  My supervision and mentoring practice is grounded in curiosity, care, and methodological openness. Inspired by a pay-it-forward ethos, I aim to help students and emerging researchers clarify their questions, navigate uncertainty, and develop confidence in transdisciplinary work.
+		</p>
+		<p class="site-lede">
+		I am interested in supporting students whose projects engage with complexity, cybernetics, information dynamics, topology, AI-mediated systems, or related questions about emergence and epistemology. I welcome projects that combine conceptual, computational, empirical, or embodied approaches to understanding complex systems.
+		</p>
+		<p class="site-lede">
+		<h3>Possible project directions</h3>
+	    <ul>
+	      <li>Modelling complex systems</li>
+	      <li>Topics related to human–AI interaction</li>
+	      <li>Information dynamics through language and communication</li>
+	      <li>Or a student-driven research project, grounded in compelling research questions and a sound methodological approach</li>
+	      <!--<li>Structural diagnostics for knowledge integrity</li>-->
+	    </ul>
+	  </p>
+
+  </section>
+
+```
+
+::: {#students-listing}
+:::
+
+```{=html}
+
+	<div class="site-callout supervision-callout">
+
+		<div class="site-kicker">Future collaborations</div>
+
+		<h2>Interested in working with me?</h2>
+
+		<p>
+		  I welcome enquiries from prospective research students
+		  interested in complexity science, cybernetics, and
+		  computational approaches to understanding complex systems.
+		</p>
+
+		<p>
+		  I am particularly keen to work with students who are
+		  curious about how structure, behaviour, and meaning emerge
+		  across physical, biological, social, and technological
+		  systems. Research projects may draw on mathematical
+		  modelling, computational simulation, topological data
+		  analysis, or transdisciplinary experimentation.
+		</p>
+
+		<div class="site-tags">
+		  <span class="site-tag">Self-organisation</span>
+		  <span class="site-tag">Complex systems</span>
+		  <span class="site-tag">Information dynamics</span>
+		  <span class="site-tag">Topological data analysis</span>
+		  <span class="site-tag">Computational modelling</span>
+		</div>
+
+		<p>
+		  If you have a research idea that resonates with these
+		  interests, I would be happy to hear from you.
+		</p>
+
+		<div class="site-callout-actions">
+		  <!--<a class="home-btn primary"
+		     href="mailto:YOUR_EMAIL">
+		    Get in touch ↗
+		  </a>-->
+		  <a class="site-link"
+		     href="../contact.html">
+		    Get in touch →
+		  </a>
+		</div>
+		
+
+	</div>
+
+
+</div>
+```

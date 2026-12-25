@@ -12,7 +12,7 @@ format:
 
 <section class="research-subpage-intro">
   <a class="back-link" href="../research.html">← Research Overview</a>
-  <div class="research-kicker">Information · Meaning · Adaptation</div>
+  <div class="site-kicker">Information · Meaning · Flow</div>
   <h2 class="research-title">Information dynamics</h2>
   <div class="research-lede">
     <h3><i>How does information evolve as it moves through complex communication networks?</i></h3>

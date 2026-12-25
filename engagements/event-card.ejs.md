@@ -29,9 +29,9 @@
       <% } %>
 
       <% if (item.categories && item.categories.length) { %>
-      <div class="event-listing-categories">
+      <div class="site-tags event-listing-categories">
         <% for (const category of item.categories) { %>
-        <span class="listing-category"><%= category %></span>
+        <span class="site-tag listing-category"><%= category %></span>
         <% } %>
       </div>
       <% } %>

@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3cbf9fa670015d5da8a21d517caf2a17.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-19f9f6dfbad63c64d447301a7ac90294.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -82,6 +82,7 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
 
 
 <link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../education-subpages.css">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -128,10 +129,25 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
   </li>  
     </ul>
   </li>
-  <li class="nav-item">
-    <a class="nav-link" href="../education.html"> 
-<span class="menu-text">Education</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-education" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Education</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-education">    
+        <li>
+    <a class="dropdown-item" href="../education.html">
+ <span class="dropdown-text">Overview</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../education/teaching-engagements.html">
+ <span class="dropdown-text">Teaching engagements</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../education/research-supervision.html">
+ <span class="dropdown-text">Research supervision</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="../engagements.html"> 
 <span class="menu-text">Engagements</span></a>
@@ -194,16 +210,101 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
 <section class="site-intro resources-intro">
   <a class="back-link" href="overview.html">← Resources Overview</a>
   <div class="site-kicker">Interactive explorations · Learning tools · Open demos</div>
-  <h2 class="anchored">Interactive Demos</h2>
-  <div class="site-lede site-muted">
+  <h2 class="anchored">Interactive demos</h2>
+  <div class="site-lede">
     <p>
-      This page gathers browser-based demonstrations developed across my research and teaching. Some accompany particular projects elsewhere on the website; others stand alone as invitations to explore foundational ideas in complexity, emergence, geometry, topology, and collective behaviour.
+      Here are some browser-based demonstrations developed across my research and teaching. Some accompany particular projects elsewhere on the website; others stand alone as invitations to explore foundational ideas in complexity, emergence, geometry, topology, and collective phenomena.
     </p>
     <p>
       Each demo is designed to be used experimentally: change one condition, watch what follows, and ask how local rules, initial states, or interactions shape the larger pattern.
     </p>
   </div>
 </section>
+
+
+
+<section class="site-section resources-section">
+  <div class="resources-section-heading">
+    <div>
+      <div class="resource-section-kicker">From research</div>
+      <h2 class="site-section-title anchored">Research-led experiments</h2>
+    </div>
+  </div>
+
+  <p>
+    The following demos translate ideas from my research into interactive form. They can also be reached from the relevant research-theme or project pages; this collection provides a single place to browse them together.
+  </p>
+    
+  <div class="resource-demo-grid resource-demo-grid-horizontal">
+
+    <a class="resource-demo-card" href="../interactive/lloyd/" aria-label="Open geometry-driven hyperuniformity Lloyd demo">
+      <div class="resource-demo-icon resource-icon-geometry" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="resource-demo-content">
+        <div class="resource-card-meta">Order, disorder, and in-between</div>
+        <h3 class="anchored">Geometry-driven Hyperuniformity</h3>
+        <p>
+          Follow a point pattern through Lloyd iterations and examine how local geometric optimisation reorganises the system. Track energy, displacement, local topology, orientational order, and low-wave-number structure.
+        </p>
+        <div class="resource-demo-tags">
+          <span>Pattern formation</span>
+          <span>Self-organisation</span>
+          <span>Spatial order</span>
+        </div>
+        <span class="resource-card-link">Launch the demo <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+
+    <a class="resource-demo-card" href="../interactive/musical_allostasis_v0.1/" aria-label="Open Musical Allostasis Digital Edition version 0.1">
+      <div class="resource-demo-icon resource-icon-music" aria-hidden="true">♪</div>
+      <div class="resource-demo-content">
+        <div class="resource-card-meta">Embodied complexity · Digital Edition</div>
+        <h3 class="anchored">Musical Allostasis v0.1</h3>
+        <p>
+          Musical Allostasis was conceived as a shared, embodied activity in which participants listen and adapt to one another in real time. The Digital Edition extends the activity into an accessible online format while preserving its core dynamics of feedback, anticipation, and collective adaptation.
+        </p>
+        <div class="resource-demo-tags">
+          <span>Collective dynamics</span>
+          <span>Feedback</span>
+          <span>Feedforward</span>
+        </div>
+        <span class="resource-card-link">Explore the Digital Edition <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    
+        <!--
+    <a class="resource-demo-card" href="../interactive/melodic_homeostasis/" aria-label="Open Melodic Homeostasis demo">
+      <div class="resource-demo-icon resource-icon-melody" aria-hidden="true">
+        <svg viewBox="0 0 120 80" role="presentation">
+          <polyline points="5,58 26,36 48,27 69,19 92,58 114,38" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          <circle cx="5" cy="58" r="5"></circle>
+          <circle cx="26" cy="36" r="5"></circle>
+          <circle cx="48" cy="27" r="5"></circle>
+          <circle cx="69" cy="19" r="5"></circle>
+          <circle cx="92" cy="58" r="5"></circle>
+          <circle cx="114" cy="38" r="5"></circle>
+        </svg>
+      </div>
+      <div class="resource-demo-content">
+        <div class="resource-card-meta">Embodied complexity · Generative music</div>
+        <h3>Melodic Homeostasis</h3>
+        <p>
+          Enter or play a short motif, then generate and compare several musical continuations using transparent rules of motif loyalty, exploration, tension, and resolution. Listen to each trajectory, inspect its piano-roll shape, or export it as MIDI.
+        </p>
+        <div class="resource-demo-tags">
+          <span>Initial conditions</span>
+          <span>Rule-based generation</span>
+          <span>Musical trajectories</span>
+        </div>
+        <span class="resource-card-link">Compose from a motif <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    -->
+
+  </div>
+</section>
+
 
 <section class="site-band">
   <div class="site-section resources-section">
@@ -212,9 +313,11 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
         <div class="resource-section-kicker">Good places to begin</div>
         <h2 class="site-section-title anchored">Explore complexity</h2>
       </div>
+      <!--
       <p>
         These demos provide accessible starting points for two recurring questions: how simple rules generate emergent behaviour, and how structure changes as the scale at which we observe a system changes.
       </p>
+      -->
     </div>
 
     <div class="resource-feature-grid">
@@ -265,101 +368,22 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
   </div>
 </section>
 
+
+
 <section class="site-section resources-section">
-  <div class="resources-section-heading">
+  <div class="resource-use-callout">
     <div>
-      <div class="resource-section-kicker">From current research</div>
-      <h2 class="site-section-title anchored">Research-led experiments</h2>
+      <div class="resource-section-kicker">A simple way to explore</div>
+      <h2 class="anchored">Change one thing at a time</h2>
+      <p>
+        Begin with the default state, then vary a single initial condition, parameter, or local rule. Observe not only what changes, but also what remains stable. Repeating this process helps reveal feedback, thresholds, path dependence, robustness, and other signatures of complex behaviour.
+      </p>
     </div>
-    <p>
-      The following demos translate ideas from my research into interactive form. They can also be reached from the relevant research-theme or project pages; this collection provides a single place to browse them together.
-    </p>
-  </div>
-
-  <div class="resource-demo-grid">
-
-    <a class="resource-demo-card" href="../interactive/lloyd/" aria-label="Open geometry-driven hyperuniformity Lloyd demo">
-      <div class="resource-demo-icon resource-icon-geometry" aria-hidden="true">
-        <span></span><span></span><span></span><span></span><span></span>
-      </div>
-      <div class="resource-demo-content">
-        <div class="resource-card-meta">Order, disorder, and in-between</div>
-        <h3 class="anchored">Geometry-driven Hyperuniformity</h3>
-        <p>
-          Follow a point pattern through Lloyd iterations and examine how local geometric optimisation reorganises the system. Track energy, displacement, local topology, orientational order, and low-wave-number structure.
-        </p>
-        <div class="resource-demo-tags">
-          <span>Pattern formation</span>
-          <span>Self-organisation</span>
-          <span>Spatial order</span>
-        </div>
-        <span class="resource-card-link">Launch the demo <span aria-hidden="true">→</span></span>
-      </div>
-    </a>
-
-    <a class="resource-demo-card" href="../interactive/musical_allostasis_v0.1/" aria-label="Open Musical Allostasis Digital Edition version 0.1">
-      <div class="resource-demo-icon resource-icon-music" aria-hidden="true">♪</div>
-      <div class="resource-demo-content">
-        <div class="resource-card-meta">Embodied complexity · Digital Edition</div>
-        <h3 class="anchored">Musical Allostasis v0.1</h3>
-        <p>
-          Musical Allostasis was conceived as a shared, embodied activity in which participants listen and adapt to one another in real time. The Digital Edition extends the activity into an accessible online format while preserving its core dynamics of feedback, anticipation, and collective adaptation.
-        </p>
-        <div class="resource-demo-tags">
-          <span>Collective dynamics</span>
-          <span>Feedback</span>
-          <span>Feedforward</span>
-        </div>
-        <span class="resource-card-link">Explore the Digital Edition <span aria-hidden="true">→</span></span>
-      </div>
-    </a>
-
-    <a class="resource-demo-card" href="../interactive/melodic_homeostasis/" aria-label="Open Melodic Homeostasis demo">
-      <div class="resource-demo-icon resource-icon-melody" aria-hidden="true">
-        <svg viewbox="0 0 120 80" role="presentation">
-          <polyline points="5,58 26,36 48,27 69,19 92,58 114,38" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline>
-          <circle cx="5" cy="58" r="5"></circle>
-          <circle cx="26" cy="36" r="5"></circle>
-          <circle cx="48" cy="27" r="5"></circle>
-          <circle cx="69" cy="19" r="5"></circle>
-          <circle cx="92" cy="58" r="5"></circle>
-          <circle cx="114" cy="38" r="5"></circle>
-        </svg>
-      </div>
-      <div class="resource-demo-content">
-        <div class="resource-card-meta">Embodied complexity · Generative music</div>
-        <h3 class="anchored">Melodic Homeostasis</h3>
-        <p>
-          Enter or play a short motif, then generate and compare several musical continuations using transparent rules of motif loyalty, exploration, tension, and resolution. Listen to each trajectory, inspect its piano-roll shape, or export it as MIDI.
-        </p>
-        <div class="resource-demo-tags">
-          <span>Initial conditions</span>
-          <span>Rule-based generation</span>
-          <span>Musical trajectories</span>
-        </div>
-        <span class="resource-card-link">Compose from a motif <span aria-hidden="true">→</span></span>
-      </div>
-    </a>
-
-  </div>
-</section>
-
-<section class="site-band">
-  <div class="site-section resources-section">
-    <div class="resource-use-callout">
-      <div>
-        <div class="resource-section-kicker">A simple way to explore</div>
-        <h2 class="anchored">Change one thing at a time</h2>
-        <p>
-          Begin with the default state, then vary a single initial condition, parameter, or local rule. Observe not only what changes, but also what remains stable. Repeating this process helps reveal feedback, thresholds, path dependence, robustness, and other signatures of complex behaviour.
-        </p>
-      </div>
-      <div class="resource-use-steps" aria-label="Suggested exploration process">
-        <span><b>1</b> Observe</span>
-        <span><b>2</b> Perturb</span>
-        <span><b>3</b> Compare</span>
-        <span><b>4</b> Reflect</span>
-      </div>
+    <div class="resource-use-steps" aria-label="Suggested exploration process">
+      <span><b>1</b> Observe</span>
+      <span><b>2</b> Perturb</span>
+      <span><b>3</b> Compare</span>
+      <span><b>4</b> Reflect</span>
     </div>
   </div>
 </section>

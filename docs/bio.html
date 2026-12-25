@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-3cbf9fa670015d5da8a21d517caf2a17.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-19f9f6dfbad63c64d447301a7ac90294.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -82,6 +82,7 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
 
 
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="education-subpages.css">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -128,10 +129,25 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
   </li>  
     </ul>
   </li>
-  <li class="nav-item">
-    <a class="nav-link" href="./education.html"> 
-<span class="menu-text">Education</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-education" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Education</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-education">    
+        <li>
+    <a class="dropdown-item" href="./education.html">
+ <span class="dropdown-text">Overview</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./education/teaching-engagements.html">
+ <span class="dropdown-text">Teaching engagements</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./education/research-supervision.html">
+ <span class="dropdown-text">Research supervision</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="./engagements.html"> 
 <span class="menu-text">Engagements</span></a>
@@ -176,7 +192,7 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><h1 class="bio-title title display-7">Bio</h1></header>
+<main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
@@ -184,8 +200,8 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
 <div class="site-page bio-page">
 
 <section class="site-intro bio-intro">
-  <div class="site-kicker">Background · Employment · Membership</div>
-  
+  <div class="site-kicker">Academic &amp; Professional Background</div>
+  <h2 class="anchored">Bio</h2>
   <div class="bio-intro-grid">
     <div class="bio-opening">
       <p class="bio-lede">I am a Lecturer at the School of Cybernetics, Australian National University (ANU), in Canberra, Australia.</p>
@@ -223,7 +239,7 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
         <div class="bio-timeline-date">Jan 2025 – Present</div>
         <div class="bio-timeline-content">
           <h3 class="anchored">Lecturer</h3>
-          <p class="bio-timeline-institution"><a href="https://cybernetics.anu.edu.au/">School of Cybernetics</a> · Australian National University</p>
+          <p class="bio-timeline-institution"><a href="https://cybernetics.anu.edu.au/">School of Cybernetics</a> · Australian National University (ANU)</p>
           <p class="bio-timeline-meta">Canberra, Australia</p>
         </div>
       </article>
@@ -231,31 +247,14 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
         <div class="bio-timeline-date">Aug 2023 – Dec 2024</div>
         <div class="bio-timeline-content">
           <h3 class="anchored">Research Associate</h3>
-          <p class="bio-timeline-institution"><a href="https://cybernetics.anu.edu.au/">School of Cybernetics</a> · Australian National University</p>
+          <p class="bio-timeline-institution"><a href="https://cybernetics.anu.edu.au/">School of Cybernetics</a> · Australian National University (ANU)</p>
           <p class="bio-timeline-meta">Canberra, Australia</p>
         </div>
       </article>
-      <!--
-      <article class="bio-timeline-item">
-        <div class="bio-timeline-date">Jun 2018 – Aug 2019</div>
-        <div class="bio-timeline-content">
-          <h3>Research Intern</h3>
-          <p class="bio-timeline-institution">Korea Institute of Science and Technology (KIST)</p>
-          <p class="bio-timeline-meta">Seoul, Republic of Korea</p>
-        </div>
-      </article>
-      <article class="bio-timeline-item">
-        <div class="bio-timeline-date">Mar 2015 – Jul 2015</div>
-        <div class="bio-timeline-content">
-          <h3>STEM Educator</h3>
-          <p class="bio-timeline-institution">KAIST Global Center for Gifted Children</p>
-          <p class="bio-timeline-meta">Daejeon, Republic of Korea</p>
-        </div>
-      </article>
-      -->
     </div>
   </div>
 </section>
+
 
 <section class="site-section bio-section" id="education">
   <div class="bio-section-header">
@@ -264,11 +263,13 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
     <p>My academic background spans mathematics and physics, with doctoral research focused on geometry-driven hyperuniformity.</p>
   </div>
   <div class="bio-timeline">
+  
     <article class="bio-timeline-item">
       <div class="bio-timeline-date">2024</div>
       <div class="bio-timeline-content">
         <h3 class="anchored">PhD in Physics</h3>
         <p class="bio-timeline-institution">Australian National University (ANU)</p>
+        <p class="bio-timeline-meta">Canberra, Australia</p>
       </div>
     </article>
 
@@ -277,29 +278,82 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
       <div class="bio-timeline-content">
         <h3 class="anchored">MSc in Mathematics</h3>
         <p class="bio-timeline-institution">École Polytechnique Fédérale de Lausanne (EPFL)</p>
+        <p class="bio-timeline-meta">Lausanne, Switzerland</p>
       </div>
     </article>
     
-    <article class="bio-timeline-item">
-      <div class="bio-timeline-date">2015</div>
-      <div class="bio-timeline-content">
-        <h3 class="anchored">BSc in Mathematics</h3>
-        <p class="bio-timeline-institution">Korea Advanced Institute of Science &amp; Technology (KAIST)</p>
-      </div>
-    </article>
+        <article class="bio-timeline-item">
+            <div class="bio-timeline-date">2015</div>
+            <div class="bio-timeline-content">
+                <h3 class="anchored">BSc in Mathematics</h3>
+                <p class="bio-timeline-institution">Korea Advanced Institute of Science &amp; Technology (KAIST)</p>
+                <p class="bio-timeline-meta">Daejeon, Republic of Korea</p>
+
+                <div class="bio-timeline-subitem">
+                  <h4 class="anchored">Undergraduate Exchange Programme</h4>
+                  <p class="bio-timeline-institution">École Polytechnique Fédérale de Lausanne (EPFL)</p>
+                  <p class="bio-timeline-meta">Lausanne, Switzerland</p>
+                  <p class="bio-timeline-meta">Sep 2013 – Jul 2014</p>
+                </div>
+
+            </div>
+        </article>
+    
   </div>
 </section>
 
 
 <section class="site-band">
-  <div class="site-section bio-section" id="membership">
+  <div class="site-section bio-section" id="experience">
     <div class="bio-section-header">
-      <div class="site-kicker">External engagement</div>
-      <h2 class="site-section-title anchored">Professional membership</h2>
-      <p>Memberships and affiliations with professional, research and educational organisations that support scholarly exchange, interdisciplinary collaboration and continued professional development.</p>
+      <div class="site-kicker">Research &amp; education</div>
+      <h2 class="site-section-title anchored">Professional experience</h2>
+      <p>Prior to my academic appointments, I gained experience in computational research and STEM education, working across research and educational institutions in South Korea.</p>
     </div>
     <div class="bio-timeline">
-    
+        
+      <article class="bio-timeline-item">
+        <div class="bio-timeline-date">Jun 2018 – Aug 2019</div>
+        <div class="bio-timeline-content">
+          <h3 class="anchored">Research Intern</h3>
+          <p class="bio-timeline-institution">Computational Science Research Center · Korea Institute of Science and Technology (KIST)</p>
+          <p class="bio-timeline-meta">Seoul, Republic of Korea</p>
+        </div>
+      </article>
+      <article class="bio-timeline-item">
+        <div class="bio-timeline-date">Mar 2015 – Jul 2015</div>
+        <div class="bio-timeline-content">
+          <h3 class="anchored">STEM Educator</h3>
+          <p class="bio-timeline-institution">KAIST Global Center for Gifted Children</p>
+          <p class="bio-timeline-meta">Daejeon, Republic of Korea</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="site-section bio-section" id="membership">
+  <div class="bio-section-header">
+    <div class="site-kicker">External engagement</div>
+    <h2 class="site-section-title anchored">Professional affiliation</h2>
+    <p>Memberships and affiliations with professional, research and educational organisations that support scholarly exchange, interdisciplinary collaboration and continued professional development.</p>
+  </div>
+  <div class="bio-timeline">
+  
+      <article class="bio-timeline-item">
+        <div class="bio-timeline-date">Nov 2026 – Present</div>
+        <div class="bio-timeline-content">
+          <h3 class="anchored">CSS Member</h3>
+          <p class="bio-timeline-institution"><a href="https://cssociety.org/">Complex Systems Society (CSS)</a></p>
+          <!--
+          <p class="bio-timeline-meta"> </p>
+          -->
+        </div>
+      </article>
+      
       <article class="bio-timeline-item">
         <div class="bio-timeline-date">Jun 2025 – Present</div>
         <div class="bio-timeline-content">
@@ -330,13 +384,12 @@ gtag('config', 'G-CPXYZFK8GC', { 'anonymize_ip': true});
       <article class="bio-timeline-item">
         <div class="bio-timeline-date">Jan 2020 – Present</div>
         <div class="bio-timeline-content">
-          <h3 class="anchored">Member</h3>
+          <h3 class="anchored">KASEA Member</h3>
           <p class="bio-timeline-institution"><a href="https://www.kasea.org.au/index.php">Korean Academy of Scientists and Engineers in Australasia (KASEA)</a></p>
           <p class="bio-timeline-meta">Australia &amp; New Zealand</p>
         </div>
       </article>
-      
-    </div>
+
   </div>
 </section>
 

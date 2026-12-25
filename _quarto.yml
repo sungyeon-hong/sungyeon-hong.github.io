@@ -22,7 +22,13 @@ website:
           - text: Embodied complexity
             href: research/embodied-complexity.qmd
       - text: Education
-        href: education.qmd
+        menu:
+          - text: Overview
+            href: education.qmd
+          - text: Teaching engagements
+            href: education/teaching-engagements.qmd
+          - text: Research supervision
+            href: education/research-supervision.qmd
       - text: Engagements
         href: engagements.qmd
       - text: Resources
@@ -43,5 +49,7 @@ website:
 format:
   html:
     theme: cosmo
-    css: styles.css
+    css:
+      - styles.css
+      - education-subpages.css
     toc: true

@@ -1,0 +1,63 @@
+# One record per current student. Entries are displayed in YAML order.
+# Use only information that the student has agreed to publish.
+#
+# Copy and uncomment this example for each student:
+#
+# - title: "name"
+#   degree: "PhD"
+#   period: "From MM YY"
+#   role: "Primary supervisor"
+#   project: "Research project title"
+#   description: >-
+#     Brief description of the student's research question,
+#     methodological approach, and the systems they are exploring.
+#
+# title = student name (required). Other fields are optional.
+# Change role to "Co-supervisor" where appropriate.
+# description is plain text. Use >- for a wrapped paragraph.
+#
+# This placeholder keeps the initial Quarto listing non-empty.
+# It is never shown as a student card, and can remain in the file
+# after you add real profiles; the empty-state text then disappears.
+
+
+- title: "Thomas Griffiths"
+  status: current
+  program: "PhD in Cybernetics"
+  period: "From February 2026"
+  role: "Primary supervisor"
+  project: "The Cybernetic City"
+  #description: >-
+  #  A brief description of the student's research interests and ongoing work.
+  tags: 
+    - deliberation
+    - politics
+
+- title: "Joshua Castle"
+  status: current
+  program: "PhD in Cybernetics"
+  period: "From February 2026"
+  role: "Co-supervisor"
+  project: "The Net Abundance in the Age of AI"
+  #description: >-
+  #  A brief description of the student's research interests and ongoing work.
+  #tags:
+  #  - 
+
+- title: "I Gusti Agung Jaya Hiswara"
+  status: former
+  program: "Future Research Talent (FRT) Program"
+  period: "Jul – Dec 2025"
+  role: "Supervisor"
+  project: "Cybernetic Water Governance"
+  description: >-
+    Inspired by the Balinese self-organising water management <i>Subak</i> system grounded on their traditional <i>Tri Hita Karana</i> (three sources of well-being) philosophy, AJ designed and built a cyber-physical system prototype modelling Subak. 
+
+- title: "Izak Lindsay"
+  status: former
+  program: "Advanced Master of Applied Cybernetics"
+  period: "Feb – Oct 2025"
+  role: "Supervisor"
+  project: "On the Mathematical History of Cybernetics"
+  #description: >-
+  #  Brief description of the completed research project.
